@@ -97,16 +97,14 @@
 %%% Настраиваем отображение списков %%%
 
 \RequirePackage{enumitem}
-\renewcommand*{\labelitemi}{\normalfont{--}}
+\renewcommand*{\labelitemi}{\normalfont{\textendash}}
 \makeatletter
     \AddEnumerateCounter{\asbuk}{\russian@alph}
 \makeatother
 \renewcommand{\labelenumii}{\asbuk{enumii})}
 \renewcommand{\labelenumiii}{\arabic{enumiii})}
-\setlist{noitemsep, leftmargin=*}
-\setlist[1]{labelindent=\parindent}
-\setlist[2]{leftmargin=\parindent}
-\setlist[3]{leftmargin=\parindent}
+\setlist[itemize,enumerate]{noitemsep, leftmargin=0pt, labelsep=3.5bp,
+  labelwidth=0pt, align=left, itemindent=\dimexpr1.25cm+3.5bp\relax}
 
 %%% Счетчики для нумерации объектов %%%
 
